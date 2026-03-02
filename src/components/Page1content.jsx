@@ -2,11 +2,11 @@ import React from 'react'
 import LeftContent from './LeftContent'
 import RightContent from './RightContent'
 
-const Page1content = () => {
+const Page1content = (props) => {
   return (
     <div className='flex justify-between'>
         <LeftContent/>
-        <RightContent/>
+        <RightContent users={props.users}/>
     </div>
   )
 }
